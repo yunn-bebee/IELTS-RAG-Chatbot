@@ -1,1 +1,18 @@
+## Data Sources
 
+All documents are official public IELTS materials. They were downloaded from the official websites of IELTS.org, British Council, or IDP IELTS.
+
+| Document | Source | URL | Covers |
+|----------|--------|-----|--------|
+| Writing Band Descriptors | IELTS.org | https://assets.ctfassets.net/unrdeg6se4ke/WfjJuLMvOxuR3JqLvQmTm/62439e8dcb84a094455b7fb91e7af526/Writing_Band_Descriptors.pdf | Official Writing Task 1 & 2 band descriptors (updated May 2023) |
+| Speaking Band Descriptors | IELTS.org | https://assets.ctfassets.net/unrdeg6se4ke/4ul2IfYljPdayvBGFOCjT2/970088eedcaaa93be952a43646152415/Speaking_Band_Descriptors.pdf | Official Speaking band descriptors |
+| Speaking Key Assessment Criteria | IELTS.org | https://assets.ctfassets.net/unrdeg6se4ke/4DZCmzIex91DnaiSse107D/7efc31d967fd91b322fea2863e4c0b18/ielts-speaking-key-assessment-criteria.ashx.pdf | Detailed indicators for Speaking criteria |
+| IELTS on Computer – Notice to Candidates | IDP / IELTS | https://assets.ctfassets.net/unrdeg6se4ke/5N9cjVVAs58DltedUfWso/ec42cab76eea7cba7b679cf55a439597/IELTS_on_Computer_Test_Notice_to_candidates.pdf | Computer test day rules and requirements |
+| IELTS On Computer: Terms and Conditions | IELTS Partners | (Registration PDF) | Registration terms, One Skill Retake rules, personal information |
+| Cancellation, Refund and Transfer Policy | British Council | https://takeielts.britishcouncil.org/book-ielts-test/cancellations-refunds | Cancellation, refund, and transfer rules |
+| Test Day Advice | British Council | https://takeielts.britishcouncil.org/take-ielts/test-day-advice | What to expect on test day, ID, rules |
+| What to Bring to an IELTS Test | IDP IELTS | https://ielts.idp.com/about/test-day/what-to-bring | Permitted and prohibited items |
+| IELTS Guide for Test Takers | IELTS.org | https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-guide-for-test-takers.pdf | Overview of the test, format, access arrangements |
+| IELTS One Skill Retake | IELTS.org | https://ielts.org/take-a-test/booking-your-test/ielts-one-skill-retake | Rules and information about One Skill Retake |
+
+**Note:** Web pages were saved as PDFs. All materials are used for educational purposes only. Users should always verify information on the official IELTS websites as policies can change.
